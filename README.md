@@ -5,25 +5,54 @@
 
 <h1 align="center">Hi 👋, I'm Allen Varghese</h1>
 
-### 🚀 What I'm Into
+<div align="center">
 
-- 🤖 Exploring **AI & Machine Learning**
-- 🧠 Experimenting with algorithms, models, and intelligent applications
-- 🛠️ Learning by building, breaking, debugging, and improving
-- 💡 Exploring new technologies and creative ways to solve problems
+  <h2>👋 About Me</h2>
+  <p>I'm exploring <b>AI &amp; Machine Learning</b> and learning by building things, breaking them, and making them better.</p>
 
-### 🔭 Currently Exploring
+  <h3>🚀 What I'm Into</h3>
+  <p>
+    🤖 Exploring <b>AI &amp; Machine Learning</b><br>
+    🧠 Experimenting with algorithms, models, and intelligent applications<br>
+    🛠️ Learning by building, breaking, debugging, and improving<br>
+    💡 Finding new technologies and creative ways to solve problems
+  </p>
 
-- Deep Learning & Neural Networks
-- Computer Vision
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- AI Agents & Intelligent Automation
+  <h3>🔭 Currently Exploring</h3>
+  <table>
+    <tr>
+      <th>Area</th>
+      <th>Focus</th>
+    </tr>
+    <tr>
+      <td align="center">🧬 <b>Deep Learning</b></td>
+      <td align="center">Neural Networks</td>
+    </tr>
+    <tr>
+      <td align="center">👁️ <b>Computer Vision</b></td>
+      <td align="center">Teaching machines to see</td>
+    </tr>
+    <tr>
+      <td align="center">💬 <b>LLMs</b></td>
+      <td align="center">Large Language Models</td>
+    </tr>
+    <tr>
+      <td align="center">📚 <b>RAG</b></td>
+      <td align="center">Retrieval-Augmented Generation</td>
+    </tr>
+    <tr>
+      <td align="center">⚙️ <b>AI Agents</b></td>
+      <td align="center">Intelligent Automation</td>
+    </tr>
+  </table>
 
-### 💭 A Little Philosophy
+  <h3>💭 A Little Philosophy</h3>
+  <p>
+    <i>"The best way to learn something is to build it yourself."</i><br>
+    Every experiment, failed attempt, and unexpected bug is another opportunity to understand things better.
+  </p>
 
-I believe the best way to learn something is to build it yourself. Every experiment, failed attempt, and unexpected bug is another opportunity to understand things better.
-
+</div>
 
 <p align="center">
 </p>
