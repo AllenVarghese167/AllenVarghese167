@@ -7,46 +7,35 @@
 
 <div align="center">
 
-  <h2>👋 About Me</h2>
+  <h2>About Me</h2>
   <p>I'm exploring <b>AI &amp; Machine Learning</b> and learning by building things, breaking them, and making them better.</p>
 
   <h3>🚀 What I'm Into</h3>
-  <p>
-    🤖 Exploring <b>AI &amp; Machine Learning</b><br>
-    🧠 Experimenting with algorithms, models, and intelligent applications<br>
-    🛠️ Learning by building, breaking, debugging, and improving<br>
-    💡 Finding new technologies and creative ways to solve problems
-  </p>
+
+</div>
+
+<div align="left">
+
+  <ul>
+    <li>🤖 Exploring <b>AI &amp; Machine Learning</b></li>
+    <li>🧠 Experimenting with algorithms, models, and intelligent applications</li>
+    <li>🛠️ Learning by building, breaking, debugging, and improving</li>
+    <li>💡 Finding new technologies and creative ways to solve problems</li>
+  </ul>
+
+</div>
+
+<div align="center">
 
   <h3>🔭 Currently Exploring</h3>
-  <table>
-    <tr>
-      <th>Area</th>
-      <th>Focus</th>
-    </tr>
-    <tr>
-      <td align="center">🧬 <b>Deep Learning</b></td>
-      <td align="center">Neural Networks</td>
-    </tr>
-    <tr>
-      <td align="center">👁️ <b>Computer Vision</b></td>
-      <td align="center">Teaching machines to see</td>
-    </tr>
-    <tr>
-      <td align="center">💬 <b>LLMs</b></td>
-      <td align="center">Large Language Models</td>
-    </tr>
-    <tr>
-      <td align="center">📚 <b>RAG</b></td>
-      <td align="center">Retrieval-Augmented Generation</td>
-    </tr>
-    <tr>
-      <td align="center">⚙️ <b>AI Agents</b></td>
-      <td align="center">Intelligent Automation</td>
-    </tr>
-  </table>
+  <p>
+    🧬 <b>Deep Learning</b> · Neural Networks<br>
+    👁️ <b>Computer Vision</b> · Teaching machines to see<br>
+    💬 <b>LLMs</b> · Large Language Models<br>
+    📚 <b>RAG</b> · Retrieval-Augmented Generation<br>
+    ⚙️ <b>AI Agents</b> · Intelligent Automation
+  </p>
 
-  <h3>💭 A Little Philosophy</h3>
   <p>
     <i>"The best way to learn something is to build it yourself."</i><br>
     Every experiment, failed attempt, and unexpected bug is another opportunity to understand things better.
