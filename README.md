@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./profile-banner.svg" width="100%" alt="Allen Varghese - Profile Banner">
+</p>
+
+
 <h1 align="center">Hi 👋, I'm Allen Varghese</h1>
 ---
 
@@ -25,7 +30,6 @@ I believe the best way to learn something is to build it yourself. Every experim
 \</p>
 
 
-<h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
 
