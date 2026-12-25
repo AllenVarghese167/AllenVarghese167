@@ -4,9 +4,17 @@
 
 \<h1 align="center">Hi 👋, I'm Allen Varghese\</h1>
 
-\<p align="center">   \<i>Curious mind • Creative thinker • Passionate builder\</i> \</p>
+\<p style="text-align: center;">
+&#x20; \<i>Curious mind • Creative thinker • Passionate builder\</i>
+\</p>
 
-\<p align="center">   Exploring the intersection of data, technology, and artificial intelligence.   \<br/>   I enjoy experimenting with ideas, developing intelligent applications,   \<br/>   and turning concepts into practical projects. \</p>
+\<p style="text-align: center;">
+&#x20; Exploring the intersection of data, technology, and artificial intelligence.
+&#x20; \<br/>
+&#x20; I enjoy experimenting with ideas, developing intelligent applications,
+&#x20; \<br/>
+&#x20; and turning concepts into practical projects.
+\</p>
 
 ---
 
@@ -26,7 +34,7 @@
 
 ### 💭 A Little Philosophy
 
-\<p align="center">
+\<p style="text-align: center;">
 &#x20; I believe the best way to understand technology is to get hands-on with it.
 &#x20; \<br/>
 &#x20; Every experiment, unexpected bug, and failed attempt is part of the process.
