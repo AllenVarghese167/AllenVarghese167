@@ -4,7 +4,6 @@
 
 
 <h1 align="center">Hi 👋, I'm Allen Varghese</h1>
----
 
 ### 🚀 What I'm Into
 
@@ -24,10 +23,6 @@
 ### 💭 A Little Philosophy
 
 I believe the best way to learn something is to build it yourself. Every experiment, failed attempt, and unexpected bug is another opportunity to understand things better.
-
-\<p align="center">
-&#x20; \<b>⚡ Always curious. Always experimenting. Always building.\</b>
-\</p>
 
 
 <p align="left">
