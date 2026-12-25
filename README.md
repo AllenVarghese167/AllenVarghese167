@@ -8,7 +8,7 @@
 <div align="center">
 
   <h2>About Me</h2>
-  <p>I'm exploring <b>AI &amp; Machine Learning</b> and learning by building things, breaking them, and making them better.</p>
+  <p>Passionate about <b>AI &amp; Machine Learning</b> and building things that think.</p>
 
   <h3>🚀 What I'm Into</h3>
 
@@ -28,17 +28,17 @@
 <div align="center">
 
   <h3>🔭 Currently Exploring</h3>
+
   <p>
-    🧬 <b>Deep Learning</b> · Neural Networks<br>
-    👁️ <b>Computer Vision</b> · Teaching machines to see<br>
-    💬 <b>LLMs</b> · Large Language Models<br>
-    📚 <b>RAG</b> · Retrieval-Augmented Generation<br>
-    ⚙️ <b>AI Agents</b> · Intelligent Automation
+    <kbd>&nbsp;💬 LLMs&nbsp;</kbd>
+    &nbsp;&nbsp;
+    <kbd>&nbsp;📚 RAG&nbsp;</kbd>
+    &nbsp;&nbsp;
+    <kbd>&nbsp;⚙️ AI Agents&nbsp;</kbd>
   </p>
 
   <p>
-    <i>"The best way to learn something is to build it yourself."</i><br>
-    Every experiment, failed attempt, and unexpected bug is another opportunity to understand things better.
+    <i>"The best way to learn something is to build it yourself."</i>
   </p>
 
 </div>
